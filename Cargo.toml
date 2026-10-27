@@ -2,7 +2,7 @@
 # =============================================================================
 [package]
 name                    = "elicit"
-version                 = "0.13.0-alpha.0"
+version                 = "0.13.1-alpha.0"
 publish                 = false
 
 description             = "SmartPointer-like structure for polymorphism."
@@ -15,7 +15,7 @@ include                 = [ "Cargo.toml",
                             "CHANGELOG.md",
                             "README.md",
                             "LICENSE-APACHE-2.0",
-                            "LICENSE-MIT"
+                            "LICENSE-MIT",
                             ]
 
 edition.workspace       = true
@@ -27,7 +27,7 @@ repository.workspace    = true
 # =============================================================================
 [workspace.package]
 edition                 = "2024"
-rust-version            = "1.85.1"
+rust-version            = "1.95.0"
 authors                 = ["hanepjiv <hanepjiv@gmail.com>"]
 license                 = "MIT OR Apache-2.0"
 documentation           = "https://docs.rs/elicit/"
@@ -36,7 +36,7 @@ repository              = "https://github.com/hanepjiv/elicit-rs.git"
 [workspace.dependencies]
 proc-macro2             = { default-features = false, version = "1.0.107" }
 quote                   = { default-features = false, version = "1.0.47" }
-syn                     = { default-features = false, version = "3.0.6" }
+syn                     = { default-features = false, version = "3.0.9" }
 # -----------------------------------------------------------------------------
 [workspace]
 exclude                 = [ "target/",
@@ -50,24 +50,18 @@ default                 = []
 parking_lot             = [ "elicit_macro/parking_lot", "dep:parking_lot" ]
 # =============================================================================
 [dependencies]
-
-# -----------------------------------------------------------------------------
-[dependencies.elicit_macro]
-default-features        = false
-version                 = "0.13.0"
-path                    = "./elicit_macro"
-# -----------------------------------------------------------------------------
-[dependencies.parking_lot]
-optional                = true
-
-default-features        = false
-version                 = "0.12.5"
+elicit_macro            = { default-features = false, version = "0.13.1",
+                            path = "./elicit_macro",
+                            }
+parking_lot             = { optional = true,
+                            default-features = false, version = "0.13.0",
+                            }
 # =============================================================================
 [lints]
 workspace               = true
 # -----------------------------------------------------------------------------
 [workspace.lints.rust]
-# rustc 1.99.0 (b940084d7 2026-09-28)
+# rustc 1.99.1 (58cf8f9c3 2026-10-13)
 
 dead_code_pub_in_binary = "warn"
 
