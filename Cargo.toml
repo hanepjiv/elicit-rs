@@ -2,7 +2,7 @@
 # =============================================================================
 [package]
 name                    = "elicit"
-version                 = "0.13.1-alpha.0"
+version                 = "0.13.1-alpha.1"
 publish                 = false
 
 description             = "SmartPointer-like structure for polymorphism."
@@ -36,7 +36,7 @@ repository              = "https://github.com/hanepjiv/elicit-rs.git"
 [workspace.dependencies]
 proc-macro2             = { default-features = false, version = "1.0.107" }
 quote                   = { default-features = false, version = "1.0.47" }
-syn                     = { default-features = false, version = "3.0.9" }
+syn                     = { default-features = false, version = "3.0.10" }
 # -----------------------------------------------------------------------------
 [workspace]
 exclude                 = [ "target/",

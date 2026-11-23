@@ -1,0 +1,4 @@
+# -*- mode:toml; coding:utf-8-unix; -*-
+# =============================================================================
+[alias]
+about-gen       = "about generate -o ThirdPartyLicenses.html about.hbs"
