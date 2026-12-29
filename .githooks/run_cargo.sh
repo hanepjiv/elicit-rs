@@ -1,4 +1,4 @@
-#!/bin/env sh
+#!/bin/env bash
 # -*- mode:sh; coding:utf-8-unix; -*-
 
 declare -A TARGET_DIR=(
@@ -12,7 +12,7 @@ declare -A TERMINAL_COLOR=(
     [GREEN]='\033[1;32m'
     [YELLOW]='\033[1;33m'
     [BLUE]='\033[1;34m'
-    [MAGENDA]='\033[1;35m'
+    [MAGENTA]='\033[1;35m'
     [CYAN]='\033[1;36m'
     [END]='\033[0m'
 )
@@ -57,7 +57,7 @@ function run_with_trace () {
     local ret=$?
 
     if [ $ret -ne 0 ]; then
-        logc RED " ...FALED"
+        logc RED " ...FAILED"
         return $ret
     fi
     logc BLUE " ...OK"

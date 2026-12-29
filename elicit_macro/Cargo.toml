@@ -2,7 +2,7 @@
 # =============================================================================
 [package]
 name                    = "elicit_macro"
-version                 = "0.13.0"
+version                 = "0.13.1"
 publish                 = true
 
 description             = "SmartPointer-like structure for polymorphism."
@@ -14,7 +14,7 @@ include                 = [ "Cargo.toml",
                             "src/**/*.rs",
                             "README.md",
                             "LICENSE-APACHE-2.0",
-                            "LICENSE-MIT"
+                            "LICENSE-MIT",
                             ]
 
 edition.workspace       = true
@@ -31,31 +31,27 @@ proc-macro              = true
 default                 = []
 parking_lot             = []
 # =============================================================================
-[dependencies.proc-macro2]
-workspace               = true
-features                = [ "proc-macro",
-                            # "nightly",
-                            # "span-locations"
-                            ]
-# -----------------------------------------------------------------------------
-[dependencies.quote]
-workspace               = true
-features                = [ "proc-macro" ]
-# -----------------------------------------------------------------------------
-[dependencies.syn]
-workspace               = true
-features                = [ #"clone-impls",
-                            "derive",
-                            "parsing",
-                            "printing",
-                            "proc-macro",
-                            "extra-traits",
-                            #"fold",
-                            "full",
-                            #"test",
-                            #"visit",
-                            #"visit-mut",
-                            ]
+[dependencies]
+proc-macro2             = { workspace   = true,
+                            features    = [ "proc-macro",
+                                            # "nightly",
+                                            # "span-locations"
+                                            ], }
+quote                   = { workspace   = true,
+                            features    = [ "proc-macro" ], }
+syn                     = { workspace   = true,
+                            features    = [ # "clone-impls",
+                                            "derive",
+                                            "parsing",
+                                            "printing",
+                                            "proc-macro",
+                                            "extra-traits",
+                                            # "fold",
+                                            "full",
+                                            # "test",
+                                            # "visit",
+                                            # "visit-mut",
+                                            ], }
 # =============================================================================
 [lints]
 workspace               = true
